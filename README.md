@@ -1,7 +1,7 @@
 
-# Krakend Playground Demo Builder
+# KrakenD Playground Demo Builder
 
-This repository contains the codebase for generating the Krakend Playground demo website using Next.js. The generated content is to be run under the relative path `/demo`.
+This repository contains the codebase for generating the demo website of the [KrakenD Playground](https://github.com/krakend/playground-community) using Next.js. The generated content is to be run under the relative path `/demo`.
 
 ## Getting Started
 
